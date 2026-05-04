@@ -8,7 +8,7 @@ export default defineNuxtConfig({
   $production: {
     devtools: { enabled: false },
   },
-  css: ["./app/assets/css/main.css"],
+  css: ["./app/assets/css/main.css", "~/assets/fonts/font.css"],
   vite: {
     plugins: [tailwindcss()],
   },

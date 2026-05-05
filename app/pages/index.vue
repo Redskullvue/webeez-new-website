@@ -4,6 +4,17 @@
       <div
         class="w-1/2 bg-green-900 min-h-screen hidden lg:flex items-center justify-center bg-blend-overlay flex-col bg-[url('/images/doodle.png')]"
       >
+        <h1
+          class="w-full my-7 text-white font-bold text-2xl flex items-center justify-center"
+        >
+          به تیم طراحی و توسعه
+          <img
+            src="/images/Webeez_prev_ui.png"
+            alt="webeez-logo2"
+            class="w-20 mx-4"
+          />
+          خوش آمدید
+        </h1>
         <TopicWheel />
       </div>
       <div

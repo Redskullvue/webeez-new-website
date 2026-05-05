@@ -2,7 +2,7 @@
   <div class="w-full flex items-center flex-col">
     <div class="w-full flex items-center justify-center">
       <div
-        class="w-1/2 bg-green-600 min-h-screen hidden lg:flex items-center justify-center flex-col"
+        class="w-1/2 bg-green-900 min-h-screen hidden lg:flex items-center justify-center bg-blend-overlay flex-col bg-[url('/images/doodle.png')]"
       >
         <TopicWheel />
       </div>
@@ -11,41 +11,45 @@
         ref="scrollContainer"
       >
         <div
-          class="p-3 w-full bg-purple-400 min-h-screen flex flex-col gap-x-3"
+          class="p-3 w-full bg-emerald-900 min-h-screen flex flex-col gap-x-3"
         >
           <div
             class="mt-4 flex items-center justify-center gap-8 min-h-screen flex-col lg:flex-row"
             id="website"
           >
-            <h2 class="max-w-[25ch] text-center text-white font-bold text-2xl">
+            <h2 class="max-w-[25ch] text-center text-white font-bold text-xl">
               طراحی انواع وبسایت های فروشگاهی ، شرکتی و 3 بعدی
             </h2>
             <img
-              src="/images/Hero.png"
+              src="/images/Hero1.png"
               alt="Hero-image"
-              class="w-60 object-contain"
+              class="w-50 object-contain transition-all animate-bounce"
+              style="
+                animation-iteration-count: infinite;
+                animation-duration: 3000ms;
+              "
             />
           </div>
         </div>
         <div
           id="bots"
-          class="w-full bg-blue-300 min-h-screen flex items-center justify-center"
+          class="w-full bg-teal-600 min-h-screen flex items-center justify-center"
         ></div>
         <div
           id="work"
-          class="w-full bg-red-300 min-h-screen flex items-center justify-center"
+          class="w-full bg-cyan-900 min-h-screen flex items-center justify-center"
         ></div>
         <div
           id="pricing"
-          class="w-full bg-red-300 min-h-screen flex items-center justify-center"
+          class="w-full bg-slate-600 min-h-screen flex items-center justify-center"
         ></div>
         <div
           id="about"
-          class="w-full bg-purple-300 min-h-screen flex items-center justify-center"
+          class="w-full bg-green-900 min-h-screen flex items-center justify-center"
         ></div>
         <div
           id="contactus"
-          class="w-full bg-red-300 min-h-screen flex items-center justify-center"
+          class="w-full bg-gray-800 min-h-screen flex items-center justify-center"
         ></div>
       </div>
     </div>

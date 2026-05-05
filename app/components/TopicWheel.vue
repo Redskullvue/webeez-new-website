@@ -9,7 +9,7 @@
         :class="
           topic.id === route.hash
             ? 'scale-150 text-white translate-x-20'
-            : 'text-gray-300 scale-75'
+            : 'text-gray-300 scale-75 hover:scale-105'
         "
       >
         <div

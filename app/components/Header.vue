@@ -10,7 +10,7 @@
       />
       <!-- NOTE : No Icon packages remember to add them later here we need a hamburger button for the menu -->
       <!-- Buttons For Desktop View -->
-      <div class="lg:flex items-center gap-x-10 text-green-300 hidden">
+      <div class="lg:flex items-center gap-x-10 text-green-100 hidden">
         <NuxtLink
           class="relative inline-block cursor-pointer pb-1 transition-all duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-green-300 after:transition-all after:duration-300 hover:after:w-full"
           >نمونه کار ها</NuxtLink

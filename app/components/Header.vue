@@ -1,7 +1,7 @@
 <template>
   <div class="w-full p-4 flex items-center justify-center gap-x-10">
     <div
-      class="flex items-center justify-around gap-x-2 w-full 2xl:w-3/4 rounded-xl backdrop-blur-lg py-3 shadow-lg shadow-slate-700"
+      class="flex items-center justify-around gap-x-2 w-full 2xl:w-3/4 rounded-xl backdrop-blur-3xl py-3 shadow-lg shadow-slate-700"
     >
       <img
         src="/images/Webeez-logo-2_prev_ui.png"

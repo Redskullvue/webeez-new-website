@@ -11,7 +11,7 @@
           <img
             src="/images/Webeez_prev_ui.png"
             alt="webeez-logo2"
-            class="w-20 mx-4"
+            class="w-24 mx-3"
           />
           خوش آمدید
         </h1>
@@ -21,6 +21,7 @@
         class="flex flex-col w-1/2 overflow-y-scroll min-h-screen max-h-screen"
         ref="scrollContainer"
       >
+        <!-- #Website -->
         <div
           class="p-3 w-full bg-emerald-900 min-h-screen flex flex-col gap-x-3"
         >
@@ -42,10 +43,14 @@
             />
           </div>
         </div>
+        <!-- #BOTS -->
         <div
           id="bots"
           class="w-full bg-teal-600 min-h-screen flex items-center justify-center"
-        ></div>
+        >
+          <BotsView />
+        </div>
+        <!-- # -->
         <div
           id="work"
           class="w-full bg-cyan-900 min-h-screen flex items-center justify-center"

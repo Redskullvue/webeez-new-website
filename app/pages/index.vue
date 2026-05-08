@@ -46,7 +46,7 @@
         <!-- #BOTS -->
         <div
           id="bots"
-          class="w-full bg-teal-600 min-h-screen flex items-center justify-center"
+          class="w-full bg-teal-600 min-h-screen flex items-center justify-center relative"
         >
           <BotsView />
         </div>
